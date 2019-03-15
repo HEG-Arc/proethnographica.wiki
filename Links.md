@@ -1,3 +1,7 @@
+## Digital preservation recommendations
+
+* https://www.canada.ca/fr/reseau-information-patrimoine/services/preservation-numerique/recommandations-petits-musees.html
+
 ## Collection management systems
 
 * https://en.wikipedia.org/wiki/Collections_management_system
